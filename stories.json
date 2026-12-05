@@ -1,22 +1,17 @@
 {
  "brief": [
   {
-   "headline": "Lawmakers release Huang testimony text",
+   "headline": "Lawmakers release Huang testimony; intel hearing Dec 10",
    "region": "AMERICAS",
    "source": "Reuters"
   },
   {
-   "headline": "Nasdaq falls 2.37% Friday; chip stocks tumble 6.4%",
-   "region": "GLOBAL",
-   "source": "AP"
-  },
-  {
-   "headline": "Fed hike expected Dec 9; 10Y yield 5.01%",
+   "headline": "Fed hike still expected Dec 9 to 4.00-4.25%; 10Y at 5.01%",
    "region": "AMERICAS",
    "source": "Reuters"
   },
   {
-   "headline": "OpenAI revenue stalls at $50B annualised",
+   "headline": "OpenAI revenue stalls at $50B annualised, 20% below target",
    "region": "AMERICAS",
    "source": "WSJ"
   },
@@ -26,7 +21,7 @@
    "source": "Reuters"
   },
   {
-   "headline": "Bolton gets six months, $2.25M fine",
+   "headline": "Ex-adviser Bolton gets six months, $2.25M fine for secrets",
    "region": "AMERICAS",
    "source": "AP"
   },
@@ -36,27 +31,62 @@
    "source": "Reuters"
   },
   {
+   "headline": "US jobless claims 181,000, lowest since May 1969",
+   "region": "AMERICAS",
+   "source": "BLS"
+  },
+  {
+   "headline": "US government jobs fall 12,000; private payrolls +6,000",
+   "region": "AMERICAS",
+   "source": "BLS"
+  },
+  {
+   "headline": "Michigan sentiment rises to 55.7 in early December",
+   "region": "AMERICAS",
+   "source": "Reuters"
+  },
+  {
+   "headline": "M5.4 quake strikes near Unalaska, Alaska",
+   "region": "AMERICAS",
+   "source": "USGS"
+  },
+  {
+   "headline": "Pistons face Celtics in NBA Cup Saturday; Cunningham out",
+   "region": "AMERICAS",
+   "source": "NBA"
+  },
+  {
    "headline": "Dollar hits 21-month high; yen slips to 161.13",
    "region": "EAST ASIA",
    "source": "Reuters"
   },
   {
-   "headline": "Brent settles $91.63, WTI $83.15 as US stocks rise",
-   "region": "GLOBAL",
+   "headline": "KOSPI falls 5.01% Friday as chip shares tumble",
+   "region": "EAST ASIA",
    "source": "Reuters"
   },
   {
-   "headline": "Strongest El Nino since 1950, WMO says",
-   "region": "GLOBAL",
-   "source": "WMO"
+   "headline": "MiniMax M4 launch lifts Hong Kong shares 47.7% intraday",
+   "region": "EAST ASIA",
+   "source": "SCMP"
   },
   {
-   "headline": "Europa Clipper swings past Earth to Jupiter",
-   "region": "GLOBAL",
-   "source": "NASA/AP"
+   "headline": "SpiceJet pauses some flights, airline says",
+   "region": "SOUTH ASIA",
+   "source": "Press reports"
   },
   {
-   "headline": "Russia summons UK, French envoys",
+   "headline": "BMKG warns extreme rain across Indonesia Saturday",
+   "region": "SE ASIA",
+   "source": "BMKG"
+  },
+  {
+   "headline": "Philippine inflation reported at 7.4%",
+   "region": "SE ASIA",
+   "source": "PSA reports"
+  },
+  {
+   "headline": "Russia summons UK, French envoys over disputed transcript",
    "region": "EUROPE",
    "source": "Reuters"
   },
@@ -66,9 +96,14 @@
    "source": "BBC/Tass"
   },
   {
-   "headline": "Chelsea host Liverpool 12:30 GMT Saturday",
+   "headline": "Chelsea host Liverpool 12:30 GMT, first of 7 Saturday games",
    "region": "EUROPE",
    "source": "TNT"
+  },
+  {
+   "headline": "E5 urge Russia to set date for talks",
+   "region": "EUROPE",
+   "source": "Reuters"
   },
   {
    "headline": "Israel kills 6 armed suspects in Daraa, southern Syria",
@@ -81,7 +116,7 @@
    "source": "Reuters/AP"
   },
   {
-   "headline": "Norris tops practice; F1 qualifying 14:00 UTC",
+   "headline": "Norris tops Friday practice; Abu Dhabi qualifying Sat 14:00 UTC",
    "region": "MIDDLE EAST",
    "source": "BBC"
   },
@@ -96,19 +131,39 @@
    "source": "Conflict Tracker"
   },
   {
-   "headline": "MiniMax M4 lifts Hong Kong shares 47.7%",
-   "region": "EAST ASIA",
-   "source": "SCMP"
-  },
-  {
-   "headline": "BMKG warns extreme rain across Indonesia Saturday",
-   "region": "SE ASIA",
-   "source": "BMKG"
-  },
-  {
-   "headline": "M5.3 quake near Lata; no tsunami warning",
+   "headline": "M5.3 quake 113 km WNW of Lata; no tsunami warning",
    "region": "OCEANIA",
    "source": "USGS"
+  },
+  {
+   "headline": "Solomon Islands plan free education 2027-2052",
+   "region": "OCEANIA",
+   "source": "Local reports"
+  },
+  {
+   "headline": "Brent settles $91.63, WTI $83.15 as US stocks rise",
+   "region": "GLOBAL",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Strongest El Nino since 1950; Pacific +3.6C Dec-Feb",
+   "region": "GLOBAL",
+   "source": "WMO"
+  },
+  {
+   "headline": "Asteroid 2026 WZ4 passes between Earth and Moon",
+   "region": "GLOBAL",
+   "source": "NASA/JPL"
+  },
+  {
+   "headline": "Bitcoin now 60% below October 2025 peak above $126,000",
+   "region": "GLOBAL",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Chip stocks tumble 6.4% as Nvidia leads Friday losses",
+   "region": "GLOBAL",
+   "source": "AP"
   }
  ],
  "cards": [
@@ -124,7 +179,7 @@
    "source": "Reuters · Fri 21:37 UTC",
    "stat": "3-4 HELD",
    "status": "REPORTED",
-   "summary": "BLA-linked attackers stormed Barrick's camp in Balochistan. Officials say 3-4 held; militants claim 20+."
+   "summary": "BLA-linked attackers stormed Barrick's camp in Balochistan. Troops launched a rescue; officials say 3-4 held, militants claim 20+."
   },
   {
    "category": "JUSTICE",
@@ -251,6 +306,34 @@
    "stat": "TRANCHE 9",
    "status": "OFFICIAL",
    "summary": "The ninth defence tranche funds drones and ammunition. It also pays for SAMP/T NG and Piorun air defence."
+  },
+  {
+   "category": "ECONOMY",
+   "city": "NEW YORK",
+   "country": "USA",
+   "headline": "AI selloff drags Nasdaq down 2.4% Friday",
+   "lat": 40.71,
+   "lon": -74.01,
+   "region": "GLOBAL",
+   "scene": "crash",
+   "source": "AP · Fri 22:11 UTC",
+   "stat": "-2.37%",
+   "status": "CONFIRMED",
+   "summary": "Nasdaq fell 586 points to 24,187; S&P 500 lost 1.5%. Chip stocks tumbled 6.4% as Nvidia led losses."
+  },
+  {
+   "category": "SPACE",
+   "city": "OVER THE ATLANTIC",
+   "country": "EARTH FLYBY",
+   "headline": "Europa Clipper swings past Earth toward Jupiter",
+   "lat": 0.5,
+   "lon": -20.0,
+   "region": "GLOBAL",
+   "scene": "rocket",
+   "source": "NASA/AP · confirmed Fri 4 Dec",
+   "stat": "3,228 KM",
+   "status": "OFFICIAL",
+   "summary": "The probe passed 3,228 km overhead Dec. 3 at 20:14 UTC. It reaches Jupiter's icy moon in 2030."
   }
  ],
  "date_check": [
