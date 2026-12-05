@@ -1,0 +1,451 @@
+{
+ "brief": [
+  {
+   "headline": "Lawmakers release Huang testimony; intel hearing Dec 10",
+   "region": "AMERICAS",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Fed hike still expected Dec 9 to 4.00-4.25%; 10Y at 5.01%",
+   "region": "AMERICAS",
+   "source": "Reuters"
+  },
+  {
+   "headline": "OpenAI revenue stalls at $50B annualised, 20% below target",
+   "region": "AMERICAS",
+   "source": "WSJ"
+  },
+  {
+   "headline": "TSMC breaks ground on fifth Arizona fab, +$100B pledged",
+   "region": "AMERICAS",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Ex-adviser Bolton gets six months, $2.25M fine for secrets",
+   "region": "AMERICAS",
+   "source": "AP"
+  },
+  {
+   "headline": "Canada adds 23,900 jobs, unemployment falls to 6.4%",
+   "region": "AMERICAS",
+   "source": "Reuters"
+  },
+  {
+   "headline": "US jobless claims 181,000, lowest since May 1969",
+   "region": "AMERICAS",
+   "source": "BLS"
+  },
+  {
+   "headline": "US government jobs fall 12,000; private payrolls +6,000",
+   "region": "AMERICAS",
+   "source": "BLS"
+  },
+  {
+   "headline": "Michigan sentiment rises to 55.7 in early December",
+   "region": "AMERICAS",
+   "source": "Reuters"
+  },
+  {
+   "headline": "M5.4 quake strikes near Unalaska, Alaska",
+   "region": "AMERICAS",
+   "source": "USGS"
+  },
+  {
+   "headline": "Pistons face Celtics in NBA Cup Saturday; Cunningham out",
+   "region": "AMERICAS",
+   "source": "NBA"
+  },
+  {
+   "headline": "Dollar hits 21-month high; yen slips to 161.13",
+   "region": "EAST ASIA",
+   "source": "Reuters"
+  },
+  {
+   "headline": "KOSPI falls 5.01% Friday as chip shares tumble",
+   "region": "EAST ASIA",
+   "source": "Reuters"
+  },
+  {
+   "headline": "MiniMax M4 launch lifts Hong Kong shares 47.7% intraday",
+   "region": "EAST ASIA",
+   "source": "SCMP"
+  },
+  {
+   "headline": "SpiceJet pauses some flights, airline says",
+   "region": "SOUTH ASIA",
+   "source": "Press reports"
+  },
+  {
+   "headline": "BMKG warns extreme rain across Indonesia Saturday",
+   "region": "SE ASIA",
+   "source": "BMKG"
+  },
+  {
+   "headline": "Philippine inflation reported at 7.4%",
+   "region": "SE ASIA",
+   "source": "PSA reports"
+  },
+  {
+   "headline": "Russia summons UK, French envoys over disputed transcript",
+   "region": "EUROPE",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Five die in accident at Sarov nuclear centre",
+   "region": "EUROPE",
+   "source": "BBC/Tass"
+  },
+  {
+   "headline": "Chelsea host Liverpool 12:30 GMT, first of 7 Saturday games",
+   "region": "EUROPE",
+   "source": "TNT"
+  },
+  {
+   "headline": "E5 urge Russia to set date for talks",
+   "region": "EUROPE",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Israel kills 6 armed suspects in Daraa, southern Syria",
+   "region": "MIDDLE EAST",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Syrian navy chief dies at Saudi base; cause disputed",
+   "region": "MIDDLE EAST",
+   "source": "Reuters/AP"
+  },
+  {
+   "headline": "Norris tops Friday practice; Abu Dhabi qualifying Sat 14:00 UTC",
+   "region": "MIDDLE EAST",
+   "source": "BBC"
+  },
+  {
+   "headline": "Gunmen burn 1,000+ houses in Plateau, residents report",
+   "region": "AFRICA",
+   "source": "Punch"
+  },
+  {
+   "headline": "Sudan army says it advances in Blue Nile",
+   "region": "AFRICA",
+   "source": "Conflict Tracker"
+  },
+  {
+   "headline": "M5.3 quake 113 km WNW of Lata; no tsunami warning",
+   "region": "OCEANIA",
+   "source": "USGS"
+  },
+  {
+   "headline": "Solomon Islands plan free education 2027-2052",
+   "region": "OCEANIA",
+   "source": "Local reports"
+  },
+  {
+   "headline": "Brent settles $91.63, WTI $83.15 as US stocks rise",
+   "region": "GLOBAL",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Strongest El Nino since 1950; Pacific +3.6C Dec-Feb",
+   "region": "GLOBAL",
+   "source": "WMO"
+  },
+  {
+   "headline": "Asteroid 2026 WZ4 passes between Earth and Moon",
+   "region": "GLOBAL",
+   "source": "NASA/JPL"
+  },
+  {
+   "headline": "Bitcoin now 60% below October 2025 peak above $126,000",
+   "region": "GLOBAL",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Chip stocks tumble 6.4% as Nvidia leads Friday losses",
+   "region": "GLOBAL",
+   "source": "AP"
+  }
+ ],
+ "cards": [
+  {
+   "category": "CONFLICT",
+   "city": "REKO DIQ",
+   "country": "PAKISTAN",
+   "headline": "Militants seize hostages at Reko Diq copper mine",
+   "lat": 29.28,
+   "lon": 62.05,
+   "region": "SOUTH ASIA",
+   "scene": "missile",
+   "source": "Reuters · Fri 21:37 UTC",
+   "stat": "3-4 HELD",
+   "status": "REPORTED",
+   "summary": "BLA-linked attackers stormed Barrick's camp in Balochistan. Troops launched a rescue; officials say 3-4 held, militants claim 20+."
+  },
+  {
+   "category": "JUSTICE",
+   "city": "FORT HOOD",
+   "country": "USA",
+   "headline": "Fort Hood killer faces firing squad Saturday",
+   "lat": 31.13,
+   "lon": -97.79,
+   "region": "AMERICAS",
+   "scene": "court",
+   "source": "Reuters/AP · Sat 19:00 GMT",
+   "stat": "19:00 GMT",
+   "status": "OFFICIAL",
+   "summary": "Hasan is set to die at 19:00 GMT, the first US military execution since 1961. He killed 13 soldiers in 2009."
+  },
+  {
+   "category": "POLITICS",
+   "city": "BANJUL",
+   "country": "GAMBIA",
+   "headline": "Gambians vote as Barrow seeks third term",
+   "lat": 13.45,
+   "lon": -16.58,
+   "region": "AFRICA",
+   "scene": "vote",
+   "source": "IEC · Sat 08:00 GMT",
+   "stat": "1,146,474",
+   "status": "OFFICIAL",
+   "summary": "Polls open 08:00-17:00 GMT for 1,146,474 voters and 7 candidates. Voters drop a marble into a drum."
+  },
+  {
+   "category": "TECHNOLOGY",
+   "city": "MOUNTAIN VIEW",
+   "country": "USA",
+   "headline": "Google, Mozilla ditch P-256 after NSA warning",
+   "lat": 37.39,
+   "lon": -122.08,
+   "region": "GLOBAL",
+   "scene": "chip",
+   "source": "Reuters · Sat 5 Dec",
+   "stat": ">50% CERTS",
+   "status": "CONFIRMED",
+   "summary": "Chrome will warn on P-256 certificates after March 15. Over half of new certificates still use the curve."
+  },
+  {
+   "category": "ECONOMY",
+   "city": "WASHINGTON",
+   "country": "USA",
+   "headline": "US payrolls fall 6,000 in November shock",
+   "lat": 38.9,
+   "lon": -77.04,
+   "region": "AMERICAS",
+   "scene": "crowd",
+   "source": "BLS · Fri 13:30 UTC",
+   "stat": "-6,000 JOBS",
+   "status": "OFFICIAL",
+   "summary": "Employers cut 6,000 jobs vs +90,000 forecast; jobless rate fell to 4.0%. Prior months were revised down 78,000."
+  },
+  {
+   "category": "DIPLOMACY",
+   "city": "DOHA",
+   "country": "QATAR",
+   "headline": "Gaza force could enter within 30 to 60 days",
+   "lat": 25.29,
+   "lon": 51.53,
+   "region": "MIDDLE EAST",
+   "scene": "summit",
+   "source": "AP · Fri 21:43 UTC",
+   "stat": "500 TROOPS",
+   "status": "REPORTED",
+   "summary": "Mladenov told AP the stabilisation force should deploy soon. About 500 troops could arrive within 60 days."
+  },
+  {
+   "category": "POLITICS",
+   "city": "MANILA",
+   "country": "PHILIPPINES",
+   "headline": "Duterte testifies as impeachment defence rests",
+   "lat": 14.6,
+   "lon": 120.98,
+   "region": "SE ASIA",
+   "scene": "court",
+   "source": "Reuters · Fri 14:49 UTC",
+   "stat": "DAY 49",
+   "status": "CONFIRMED",
+   "summary": "VP Sara Duterte faced the Senate court on day 49. Verdict may come Dec 17; 14 of 20 senator-judges must convict."
+  },
+  {
+   "category": "HEALTH",
+   "city": "GALKAYO",
+   "country": "SOMALIA",
+   "headline": "Somalia cholera cases hit yearly high",
+   "lat": 6.77,
+   "lon": 47.43,
+   "region": "AFRICA",
+   "scene": "pill",
+   "source": "Reuters/WHO · Fri 12:05 UTC",
+   "stat": "2,500+ CASES",
+   "status": "OFFICIAL",
+   "summary": "WHO reported 2,500+ cases last week, up 60% in three weeks. Nine died in Baidoa; 15,000+ displaced."
+  },
+  {
+   "category": "CLIMATE",
+   "city": "SYDNEY",
+   "country": "AUSTRALIA",
+   "headline": "Sydney tops 41.7C as heatwave breaks December records",
+   "lat": -33.87,
+   "lon": 151.21,
+   "region": "OCEANIA",
+   "scene": "sun",
+   "source": "Guardian/BoM · Fri 4 Dec",
+   "stat": "41.7C",
+   "status": "OFFICIAL",
+   "summary": "Sydney Airport and Richmond hit 41.7C at Friday's peak. A southerly change eases the coast Saturday."
+  },
+  {
+   "category": "DEFENSE",
+   "city": "BRUSSELS",
+   "country": "BELGIUM",
+   "headline": "EU sends 1.79bn euros to Ukraine for air defence",
+   "lat": 50.85,
+   "lon": 4.35,
+   "region": "EUROPE",
+   "scene": "plane",
+   "source": "European Commission · Fri 4 Dec",
+   "stat": "TRANCHE 9",
+   "status": "OFFICIAL",
+   "summary": "The ninth defence tranche funds drones and ammunition. It also pays for SAMP/T NG and Piorun air defence."
+  },
+  {
+   "category": "ECONOMY",
+   "city": "NEW YORK",
+   "country": "USA",
+   "headline": "AI selloff drags Nasdaq down 2.4% Friday",
+   "lat": 40.71,
+   "lon": -74.01,
+   "region": "GLOBAL",
+   "scene": "crash",
+   "source": "AP · Fri 22:11 UTC",
+   "stat": "-2.37%",
+   "status": "CONFIRMED",
+   "summary": "Nasdaq fell 586 points to 24,187; S&P 500 lost 1.5%. Chip stocks tumbled 6.4% as Nvidia led losses."
+  },
+  {
+   "category": "SPACE",
+   "city": "OVER THE ATLANTIC",
+   "country": "EARTH FLYBY",
+   "headline": "Europa Clipper swings past Earth toward Jupiter",
+   "lat": 0.5,
+   "lon": -20.0,
+   "region": "GLOBAL",
+   "scene": "rocket",
+   "source": "NASA/AP · confirmed Fri 4 Dec",
+   "stat": "3,228 KM",
+   "status": "OFFICIAL",
+   "summary": "The probe passed 3,228 km overhead Dec. 3 at 20:14 UTC. It reaches Jupiter's icy moon in 2030."
+  }
+ ],
+ "date_check": [
+  "Buffett dies at 96 - Dec 1",
+  "Kyiv Obolon mall strike - Thu 3 Dec",
+  "Los Angeles M5.0 - Sat 28 Nov",
+  "OPEC+ December target - set Nov 1",
+  "Kim Jong Un China visit - Dec 1-3",
+  "First Hormuz mine claim - Dec 1"
+ ],
+ "date_long": "SATURDAY, 5 DECEMBER 2026",
+ "footer_sources": "Saturday 5 December 2026 edition. Every story carries its own UTC time and source; Friday-night developments are labelled Fri.",
+ "key_numbers": [
+  {
+   "label": "Bitcoin 00:17 UTC Sat",
+   "value": "$45,008"
+  },
+  {
+   "label": "Kyiv ballistic strike Fri",
+   "value": "2 dead"
+  },
+  {
+   "label": "Iran mine claim, Hormuz",
+   "value": "3 tankers"
+  },
+  {
+   "label": "US November payrolls",
+   "value": "-6,000"
+  },
+  {
+   "label": "Gambia voters Saturday",
+   "value": "1,146,474"
+  },
+  {
+   "label": "Sydney Friday peak",
+   "value": "41.7C"
+  }
+ ],
+ "lead": [
+  {
+   "category": "ECONOMY",
+   "city": "NEW YORK",
+   "country": "USA",
+   "headline": "Bitcoin crashes below $45,000 in weekend rout",
+   "lat": 40.71,
+   "lon": -74.01,
+   "region": "GLOBAL",
+   "scene": "crash",
+   "source": "WSJ/CoinDesk · Sat 00:17 UTC",
+   "stat": "-18.5% WEEK",
+   "status": "CONFIRMED",
+   "summary": "BTC hit $45,008 at 00:17 UTC Saturday after $48,688 Friday. It fell 18.5% this week on AI encryption fears."
+  },
+  {
+   "category": "CONFLICT",
+   "city": "KYIV",
+   "country": "UKRAINE",
+   "headline": "Russian ballistic missiles kill 2 in Kyiv",
+   "lat": 50.45,
+   "lon": 30.52,
+   "region": "EUROPE",
+   "scene": "barrage",
+   "source": "Reuters · Fri 19:49 UTC",
+   "stat": "2 DEAD",
+   "status": "CONFIRMED",
+   "summary": "Ballistic missiles hit Kyiv on Friday evening, killing 2 and wounding 11. Mayor Klitschko put the injured at 12, including two 16-year-olds."
+  },
+  {
+   "category": "ENERGY",
+   "city": "STRAIT OF HORMUZ",
+   "country": "OMAN",
+   "headline": "Iran says 3 tankers hit mines in Hormuz",
+   "lat": 26.57,
+   "lon": 56.27,
+   "region": "MIDDLE EAST",
+   "scene": "ship",
+   "source": "Reuters · Fri 12:12 UTC",
+   "stat": "3 TANKERS",
+   "status": "REPORTED",
+   "summary": "The Guards said 3 tankers exploded since Thursday night and 2 turned back. CENTCOM said a US aircraft destroyed a 2nd IRGC mine drone on 3 Dec."
+  }
+ ],
+ "timeline": [
+  {
+   "label": "BTC $45,008",
+   "time": "00:17",
+   "dx": 25
+  },
+  {
+   "label": "Gambia polls open",
+   "time": "08:00",
+   "dx": 0
+  },
+  {
+   "label": "Chelsea-Liverpool",
+   "time": "12:30",
+   "dx": -40
+  },
+  {
+   "label": "F1 qualifying",
+   "time": "14:00",
+   "dx": 30
+  },
+  {
+   "label": "Gambia polls close",
+   "time": "17:00",
+   "dx": -48
+  },
+  {
+   "label": "Fort Hood execution",
+   "time": "19:00",
+   "dx": 18
+  }
+ ]
+}
